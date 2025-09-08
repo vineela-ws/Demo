@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="LoanDepartment">
+	
+  <test thread-count="5" name="Regression">
+	<groups>
+		<run>
+			<exclude name = "Smoke"/>;   //It will run all other testcases otherthan smoke tag cases
+            <include name = "Smoke"/>;  //It will run only Smoke TestCases
+
+		</run>
+	</groups>
+    <classes>
+      <class name="com.qa.test.Day1"/>    
+      <class name="com.qa.test.Day2"/>
+      <class name="com.qa.test.Day3"/>
+      <class name="com.qa.test.Day4"/>
+    </classes>
+  </test> <!-- Test -->
+   
+</suite> <!-- Suite -->
