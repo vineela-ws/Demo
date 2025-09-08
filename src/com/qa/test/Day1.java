@@ -24,6 +24,7 @@ public class Day1 {
 	@AfterSuite
 	public void afterSuiteTest() {
 		System.out.println("I am the last one");
+		System.out.println("I am doing my chnages");
 	}
 
 }
